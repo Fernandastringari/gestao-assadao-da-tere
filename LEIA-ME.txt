@@ -1,0 +1,19 @@
+GESTÃO ASSADÃO DA TERE — PROTÓTIPO INICIAL
+
+O que contém:
+- Painel de resumo
+- Lançamentos financeiros de entrada e saída
+- Cadastro simples de itens de estoque
+- DRE gerencial simplificada
+- Estrutura PWA para instalação no Windows/celular e cache offline
+
+IMPORTANTE:
+Esta versão é um protótipo. Os dados são gravados no armazenamento local do navegador e neste dispositivo. Não existe login, sincronização entre matriz/filial, backup na nuvem, controle multiusuário nem emissão/importação fiscal de XML implementada. Não usar para escrituração oficial ou como único registro financeiro/estoque.
+
+PUBLICAÇÃO GRATUITA:
+1. Crie uma conta na plataforma de hospedagem estática escolhida (por exemplo, Vercel ou GitHub Pages).
+2. Envie os arquivos desta pasta para um repositório GitHub.
+3. Na hospedagem, importe o repositório e publique como site estático, sem comando de build e com a pasta raiz como diretório de saída.
+4. Depois de publicado em HTTPS, abra o endereço no Chrome/Edge. Use o ícone de instalação na barra de endereço ou Menu > Salvar e compartilhar > Instalar página como aplicativo.
+
+Antes de usar com dados reais, será necessário implementar banco de dados remoto, autenticação individual, permissões por unidade, backup e sincronização segura. A disponibilidade dos planos gratuitos pode mudar e ter limites.
